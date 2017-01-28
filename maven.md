@@ -1,6 +1,6 @@
 projectの雛形を作る
 ```
-$ mvn -B archetype:generate -DgroupId=com.example -DartifactId=spring-boot-sandbox -Dversion=0.0.1-SNAPSHOT -DarchetypeArtifactId=maven-archetype-quickstart
+$ mvn -B archetype:generate -DgroupId=com.example -DartifactId=spring-boot-sample -Dversion=0.0.1-SNAPSHOT -DarchetypeArtifactId=maven-archetype-quickstart
 ```
 
 appを起動する
