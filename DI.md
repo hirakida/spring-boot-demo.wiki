@@ -23,7 +23,7 @@
 |----------------|------|
 | DI | Dependency Injection<br>依存性を注入すること<br>あるクラスに必要となるコンポーネントを設定すること |
 | DIコンテナ | DIを自動で行い、インスタンスの組み立ててくれる基盤<br>Spring FrameworkではApplicationContextがDIコンテナの役割を担う|
-| Bean | DIコンテナに登録するコンポーネントのこと |
+| Bean | SpringのDIコンテナに登録して管理されているコンポーネント（インスタンス）のこと |
 | Bean定義 | Configurationのこと |
 | lookup| DIコンテナからBeanを取得すること |
 | component-scan | Bean定義用のアノテーションが付与されたクラスをスキャンしてDIコンテナに登録する |
